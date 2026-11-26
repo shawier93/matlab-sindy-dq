@@ -1,6 +1,6 @@
 # SINDy for d–q current dynamics
 
-Prepare a data, fit sparse differential equations for `id` and `iq`, and replay the currents with fixed-step RK4.
+Prepare a data, fit sparse differential equations for `id` and `iq`.
 
 ## Run in MATLAB
 
