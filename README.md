@@ -30,7 +30,6 @@ File 2 requires a scalar struct named **`D`** in the MATLAB workspace. The saved
 | `segment` | N numeric segment IDs. Change the ID at each file boundary or discontinuity. |
 | `Ts` | Positive sample interval in seconds, uniform within each segment. |
 
-Optional fields include `raw` for raw-current plots, `tFile` for file-relative training windows, `joinRows` for boundaries within legacy segment IDs, and `validForIdentification` to mark usable samples. For older datasets without a validity mask, `sgFrame` specifies the Savitzky–Golay frame length. `filterBeforeSelection` indicates that filtering preceded segment selection.
 
 ## Candidate library
 
